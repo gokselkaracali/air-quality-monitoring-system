@@ -36,9 +36,10 @@ nav {
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
-    padding: 20px 0;
+    padding: 20px 30px;
+    width: 100% !important;
+    max-width: none !important;
 }
-
 .logo {
     color: #ffffff;
     font-size: 22px;
