@@ -48,3 +48,10 @@ GitHub Pages üzerinden yayımlandıktan sonra bağlantı eklenecektir.
 
 - Öğrenci: Göksel Karaçalı
 - Danışman: Doç. Dr. Abdullah Çalışkan
+
+
+## Proje Tanıtım Web Sitesi
+
+Projenin amacı, çözüm yaklaşımı, sistem mimarisi, zaman planı ve güncel ilerleme durumu aşağıdaki bağlantı üzerinden incelenebilir.
+
+[Proje Tanıtım Web Sitesi](https://gokselkaracali.github.io/air-quality-monitoring-system/)
