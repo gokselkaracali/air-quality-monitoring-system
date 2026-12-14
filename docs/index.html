@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Tabanlı Akıllı Hava Kalitesi İzleme ve Tahmin Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a class="logo" href="#anasayfa">AirQuality IoT</a>
+            <ul>
+                <li><a href="#proje">Proje</a></li>
+                <li><a href="#mimari">Mimari</a></li>
+                <li><a href="#plan">Zaman Planı</a></li>
+                <li><a href="#ekip">Ekip</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="anasayfa">
+            <div class="container">
+                <span class="tag">BIL401 - Bitirme Çalışması I</span>
+
+                <h1>ESP32 Tabanlı Akıllı Hava Kalitesi İzleme ve Tahmin Sistemi</h1>
+
+                <p>Kahramanmaraş Sütçü İmam Üniversitesi - Bilgisayar Mühendisliği Bölümü</p>
+
+                <a class="button" href="#proje">Projeyi İncele</a>
+            </div>
+        </section>
+
+        <section class="container section" id="proje">
+            <h2>Proje Hakkında</h2>
+
+            <div class="grid">
+
+                <article class="card">
+                    <h3>Problem Tanımı</h3>
+                    <p>
+                        Kapalı ortamlarda yetersiz havalandırma ve hava
+                        kirleticilerinin artması yaşam kalitesini olumsuz
+                        etkileyebilmektedir. Hava kalitesindeki değişimlerin
+                        düzenli olarak takip edilmemesi, gerekli önlemlerin
+                        zamanında alınmasını zorlaştırmaktadır.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Çözüm Yaklaşımı</h3>
+                    <p>
+                        ESP32 mikrodenetleyici ve çevresel sensörler
+                        kullanılarak CO₂, PM2.5, PM10, sıcaklık ve nem
+                        değerlerinin ölçülmesi, veri tabanında saklanması
+                        ve web tabanlı bir arayüz üzerinden kullanıcıya
+                        sunulması hedeflenmektedir. Geçmiş ölçüm
+                        verilerinden yararlanılarak hava kalitesinin
+                        tahmin edilmesi ve kullanıcıya havalandırma
+                        önerileri sunulması amaçlanmaktadır.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section alternate" id="mimari">
+            <div class="container">
+
+                <h2>Önerilen Sistem Mimarisi</h2>
+
+                <div class="architecture">
+
+                    <div class="node">
+                        <strong>Sensörler</strong>
+                        <span>CO₂, PM2.5, PM10, sıcaklık ve nem</span>
+                    </div>
+
+                    <div class="arrow">↓</div>
+
+                    <div class="node">
+                        <strong>ESP32</strong>
+                        <span>Veri toplama ve işleme</span>
+                    </div>
+
+                    <div class="arrow">↓ Wi-Fi</div>
+
+                    <div class="node">
+                        <strong>Sunucu</strong>
+                        <span>Verilerin alınması ve işlenmesi</span>
+                    </div>
+
+                    <div class="arrow">↕</div>
+
+                    <div class="node">
+                        <strong>Veri Tabanı</strong>
+                        <span>Ölçüm verilerinin saklanması</span>
+                    </div>
+
+                    <div class="arrow">↓</div>
+
+                    <div class="node">
+                        <strong>Veri Analizi ve Tahmin</strong>
+                        <span>Geçmiş ölçümlerin değerlendirilmesi</span>
+                    </div>
+
+                    <div class="arrow">↓</div>
+
+                    <div class="node">
+                        <strong>Web Arayüzü</strong>
+                        <span>Ölçümler, grafikler ve öneriler</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="container section" id="plan">
+
+            <h2>Proje Zaman Planı</h2>
+
+            <div class="timeline">
+
+                <div class="step completed">
+                    <h3>1. Literatür Araştırması</h3>
+                    <strong>Tamamlandı</strong>
+                </div>
+
+                <div class="step completed">
+                    <h3>2. Donanım ve Teknoloji Seçimi</h3>
+                    <strong>Tamamlandı</strong>
+                </div>
+
+                <div class="step completed">
+                    <h3>3. Sistem Gereksinimleri ve Tasarımı</h3>
+                    <strong>Tamamlandı</strong>
+                </div>
+
+                <div class="step completed">
+                    <h3>4. İlk Prototip Simülasyonu</h3>
+                    <strong>Tamamlandı</strong>
+                </div>
+
+                <div class="step">
+                    <h3>5. Veri Tabanı ve Haberleşme</h3>
+                    <strong>Planlanıyor</strong>
+                </div>
+
+                <div class="step">
+                    <h3>6. Tahmin Modelinin Geliştirilmesi</h3>
+                    <strong>Planlanıyor</strong>
+                </div>
+
+                <div class="step">
+                    <h3>7. Web Arayüzünün Geliştirilmesi</h3>
+                    <strong>Planlanıyor</strong>
+                </div>
+
+                <div class="step">
+                    <h3>8. Sistem Entegrasyonu ve Testleri</h3>
+                    <strong>Planlanıyor</strong>
+                </div>
+
+            </div>
+
+            <h2>Projenin Güncel Durumu</h2>
+
+            <article class="card">
+                <p>
+                    Literatür araştırması, donanım seçimi, sistem
+                    gereksinimlerinin belirlenmesi ve sistem tasarımı
+                    tamamlanmıştır. Wokwi simülasyon ortamında ESP32 ve
+                    DHT22 sensörü kullanılarak sıcaklık ve nem değerlerinin
+                    okunması ve seri monitörde anlık olarak görüntülenmesi
+                    başarıyla gerçekleştirilmiştir. Projenin diğer
+                    bileşenleri geliştirme aşamasındadır.
+                </p>
+
+                <a class="button"
+                   href="https://github.com/gokselkaracali/air-quality-monitoring-system/tree/main/prototype"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Prototip Kodları
+                </a>
+            </article>
+
+        </section>
+
+        <section class="section alternate" id="ekip">
+
+            <div class="container">
+
+                <h2>Proje Ekibi</h2>
+
+                <div class="grid team">
+
+                    <article class="card">
+                        <span>Öğrenci</span>
+                        <h3>Göksel Karaçalı</h3>
+                   
+                    </article>
+
+                    <article class="card">
+                        <span>Proje Danışmanı</span>
+                        <h3>Doç. Dr. Abdullah Çalışkan</h3>
+                      
+                    </article>
+
+                </div>
+
+                <a class="button"
+                   href="https://github.com/gokselkaracali/air-quality-monitoring-system"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub Proje Deposu
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Kahramanmaraş Sütçü İmam Üniversitesi</p>
+        <p>Bilgisayar Mühendisliği | BIL401 Bitirme Çalışması I</p>
+    </footer>
+
+</body>
+</html>
