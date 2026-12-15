@@ -40,10 +40,6 @@ Proje araştırma, planlama ve tasarım aşamasındadır.
 
 Prototip geliştirildikçe kurulum adımları eklenecektir.
 
-## Proje Web Sitesi
-
-GitHub Pages üzerinden yayımlandıktan sonra bağlantı eklenecektir.
-
 ## Proje Ekibi
 
 - Öğrenci: Göksel Karaçalı
