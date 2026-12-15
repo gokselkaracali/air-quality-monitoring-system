@@ -34,7 +34,7 @@ Sistemin yalnızca mevcut hava kalitesi değerlerini göstermesi değil, geçmi�
 
 ## Projenin Güncel Durumu
 
-Proje araştırma, planlama ve tasarım aşamasındadır.
+Projenin literatür araştırması, donanım seçimi, sistem gereksinimlerinin belirlenmesi, sistem tasarımı ve ilk prototip simülasyonu tamamlanmıştır. Projenin diğer bileşenlerine yönelik geliştirme çalışmaları devam etmektedir.
 
 ## Kurulum
 
